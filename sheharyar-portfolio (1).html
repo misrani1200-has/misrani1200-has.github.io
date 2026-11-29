@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sheharyar | IT Student & Developer Portfolio</title>
+<meta name="description" content="Sheharyar – Information Technology student building clean, modern web and Python projects. View projects, CV and get in touch.">
+<meta name="theme-color" content="#070b1a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b1a;--card:rgba(255,255,255,.05);--bd:rgba(255,255,255,.1);--tx:#e8ecff;--mu:#9aa4c7;--b:#3b82f6;--c:#22d3ee;--p:#a855f7;--g:linear-gradient(120deg,#3b82f6,#22d3ee 50%,#a855f7);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.7 Inter,system-ui,sans-serif;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;width:50vmax;height:50vmax;border-radius:50%;filter:blur(110px);opacity:.28;z-index:-1;animation:float 16s ease-in-out infinite alternate}
+body:before{background:var(--b);top:-15vmax;left:-15vmax}
+body:after{background:var(--p);bottom:-15vmax;right:-15vmax;animation-delay:-6s}
+@keyframes float{to{transform:translate(8vmax,6vmax) scale(1.15)}}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.15;margin:0}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+section{padding:84px 0}
+.gt{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:shift 6s linear infinite}
+@keyframes shift{to{background-position:200% 0}}
+.tag{font:600 13px 'Space Grotesk';letter-spacing:.18em;color:var(--c);text-transform:uppercase}
+h2{font-size:clamp(28px,5vw,42px);margin:8px 0 36px}
+.glass{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:26px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .3s,border-color .3s,box-shadow .3s}
+.glass:hover{transform:translateY(-5px);border-color:rgba(34,211,238,.5);box-shadow:0 14px 40px -12px rgba(59,130,246,.5)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:600 15px Inter;cursor:pointer;transition:.3s}
+.btn:hover{transform:translateY(-3px);border-color:var(--c);box-shadow:0 0 24px rgba(34,211,238,.35)}
+.btn.pri{background:var(--g);border:0;color:#fff;box-shadow:0 8px 30px -8px rgba(59,130,246,.8)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(7,11,26,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--bd)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:700 18px 'Space Grotesk'}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--g);display:grid;place-items:center;font-size:15px;color:#fff;box-shadow:0 0 20px rgba(168,85,247,.6)}
+.links{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.links a{color:var(--mu);font-size:14px;font-weight:500;transition:.2s}
+.links a:hover,.links a.on{color:var(--c)}
+.burger{display:none;background:none;border:0;color:var(--tx);font-size:28px;cursor:pointer}
+@media(max-width:820px){.burger{display:block}.links{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(7,11,26,.96);max-height:0;overflow:hidden;transition:max-height .35s}.links.open{max-height:480px}.links a{display:block;padding:14px 24px}}
+/* hero */
+#home{min-height:100svh;display:flex;align-items:center;padding-top:100px}
+.hero{display:grid;gap:40px;grid-template-columns:1.3fr 1fr;align-items:center}
+.hi{color:var(--mu)}
+h1{font-size:clamp(44px,10vw,88px);letter-spacing:-.02em;margin:10px 0}
+.type{font:600 clamp(18px,3vw,26px) 'Space Grotesk';min-height:1.6em;color:var(--c)}
+.type:after{content:"|";animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.hero p{color:var(--mu);max-width:560px}
+.orb{aspect-ratio:1;max-width:320px;margin:auto;width:100%;border-radius:50%;display:grid;place-items:center;font:700 clamp(64px,12vw,110px) 'Space Grotesk';background:var(--card);border:1px solid var(--bd);position:relative;box-shadow:0 0 80px rgba(59,130,246,.4),inset 0 0 60px rgba(168,85,247,.25)}
+.orb:before{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed rgba(34,211,238,.5);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.orb{max-width:200px;order:-1}}
+/* grids */
+.g2{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.info li{list-style:none;padding:8px 0;border-bottom:1px solid var(--bd);display:flex;justify-content:space-between;gap:12px;color:var(--mu)}
+.info li b{color:var(--tx);font-weight:500;text-align:right}
+.info{padding:0;margin:0}
+.skill h3{font-size:17px;display:flex;justify-content:space-between;margin-bottom:12px}
+.bar{height:8px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--g);border-radius:9px;transition:width 1.4s cubic-bezier(.2,.8,.2,1);box-shadow:0 0 14px var(--c)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{font-size:12px;padding:4px 12px;border-radius:99px;background:rgba(59,130,246,.15);color:#9cc3ff;border:1px solid rgba(59,130,246,.3)}
+.proj p{color:var(--mu);font-size:15px}
+.proj h3{font-size:21px;margin-bottom:8px}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+/* contact */
+.cl{display:flex;align-items:center;gap:14px;padding:12px 0;color:var(--mu)}
+.cl span.ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(34,211,238,.12);font-size:19px;flex:none}
+.cl a:hover{color:var(--c)}
+.cl small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.1em}
+.cl div{overflow-wrap:anywhere}
+label{display:block;font-size:13px;color:var(--mu);margin:14px 0 6px}
+input,textarea{width:100%;padding:13px 16px;border-radius:12px;border:1px solid var(--bd);background:rgba(0,0,0,.3);color:var(--tx);font:inherit;transition:.2s}
+input:focus,textarea:focus{outline:0;border-color:var(--c);box-shadow:0 0 0 3px rgba(34,211,238,.2)}
+.err{color:#fb7185;font-size:12px;min-height:16px}
+.hp{position:absolute;left:-9999px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,150%);padding:14px 22px;border-radius:14px;background:#0f2a2a;border:1px solid #22d3ee;color:#d8fbff;z-index:99;transition:.5s;max-width:90vw;text-align:center}
+#toast.show{transform:translate(-50%,0)}
+#toast.bad{background:#2a0f17;border-color:#fb7185;color:#ffe0e6}
+footer{text-align:center;padding:30px 20px;color:var(--mu);font-size:14px;border-top:1px solid var(--bd)}
+/* CV modal */
+#cvm{position:fixed;inset:0;background:rgba(3,5,14,.85);z-index:80;display:none;overflow:auto;padding:20px}
+#cvm.open{display:block}
+.paper{max-width:760px;margin:20px auto;background:#fff;color:#111;border-radius:12px;padding:34px;font-size:14px;line-height:1.55}
+.paper h1{font-size:34px;color:#111}.paper h3{margin:18px 0 6px;border-bottom:2px solid #3b82f6;padding-bottom:3px;color:#1d4ed8}
+.paper ul{margin:4px 0;padding-left:18px}
+.cvbar{max-width:760px;margin:auto;display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+@media print{body>*:not(#cvm){display:none!important}body:before,body:after{display:none}#cvm{position:static;display:block!important;background:#fff;padding:0}.cvbar{display:none}.paper{margin:0;border-radius:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a href="#home" class="logo"><span class="mark">SH</span>SHEHARYAR</a>
+<button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">☰</button>
+<ul class="links" id="links">
+<li><a href="#about">About</a></li><li><a href="#objective">Objective</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#cv">CV</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></div></header>
+
+<main>
+<section id="home"><div class="wrap hero">
+<div>
+<div class="hi">Hello, I’m</div>
+<h1 class="gt">SHEHARYAR</h1>
+<div class="type" id="type" aria-live="polite"></div>
+<p>Information Technology student passionate about web development, Python and databases. I turn ideas into clean, fast and user-friendly digital experiences while building a strong foundation for a career in tech.</p>
+<div class="row" style="margin-top:26px">
+<a class="btn pri" href="#contact">Get in Touch</a>
+<a class="btn" data-bind="github" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" data-bind="linkedin" target="_blank" rel="noopener">LinkedIn</a>
+<button class="btn" data-cv="view">View CV</button>
+</div></div>
+<div class="orb"><span class="gt">SH</span></div>
+</div></section>
+
+<section id="about"><div class="wrap reveal">
+<div class="tag">01 — About Me</div><h2>Curious mind, <span class="gt">builder mindset</span></h2>
+<div class="g2">
+<div class="glass"><p style="margin-top:0;color:var(--mu)">I’m Sheharyar, an IT student who enjoys solving problems with code. I love learning new technologies, building small but meaningful projects and understanding how software works from the interface down to the database.</p>
+<p style="color:var(--mu);margin-bottom:0">Outside of coding I enjoy exploring new tools, following tech trends and improving my skills through practice and collaboration. My goal is to grow into a well-rounded software professional.</p></div>
+<div class="glass"><ul class="info">
+<li>Name<b>Sheharyar</b></li><li>Field<b>Information Technology</b></li><li>Interests<b>Web, Python, Databases</b></li><li>Goal<b>Software Developer</b></li><li>Location<b data-bind="location"></b></li></ul></div>
+</div></div></section>
+
+<section id="objective"><div class="wrap reveal">
+<div class="tag">02 — Career Objective</div><h2>Where I’m <span class="gt">heading</span></h2>
+<div class="glass" style="border-left:4px solid var(--c)"><p style="margin:0;font-size:18px;color:var(--mu)">To grow as an Information Technology professional by continuously learning, sharpening my technical skills and applying them to real-world projects. I am seeking internship and entry-level opportunities where I can contribute, learn from experienced teams and build a rewarding long-term career in technology.</p></div>
+</div></section>
+
+<section id="education"><div class="wrap reveal">
+<div class="tag">03 — Education</div><h2>Academic <span class="gt">journey</span></h2>
+<div class="g2">
+<div class="glass"><h3>BS Information Technology</h3><p style="color:var(--c);margin:6px 0">University of Sindh</p><p style="color:var(--mu);margin:0">Currently enrolled · 6th Semester · Expected graduation 2028</p></div>
+<div class="glass"><h3>Academic Qualifications</h3><ul class="info"><li>Intermediate<b>[Your College / Board]</b></li><li>Matriculation<b>[Your School / Board]</b></li><li>Focus<b>Programming, Databases, Web</b></li></ul></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap">
+<div class="tag">04 — Technical Skills</div><h2>My <span class="gt">toolbox</span></h2>
+<div class="g2" id="skillGrid"></div></div></section>
+
+<section id="projects"><div class="wrap">
+<div class="tag">05 — Projects</div><h2>Featured <span class="gt">work</span></h2>
+<div class="g2" id="projGrid"></div></div></section>
+
+<section id="cv"><div class="wrap reveal">
+<div class="tag">06 — CV / Resume</div><h2>My <span class="gt">resume</span></h2>
+<div class="glass" style="text-align:center"><p style="margin-top:0;color:var(--mu)">View my CV instantly, or save it as a PDF to your phone or computer.</p>
+<div class="row" style="justify-content:center"><button class="btn pri" data-cv="view">View CV</button><button class="btn" data-cv="download">Download CV (PDF)</button></div></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="tag">07 — Contact</div><h2>Let’s <span class="gt">work together</span></h2>
+<div class="g2">
+<div class="glass">
+<div class="cl"><span class="ic">✉</span><div><small>Email</small><a data-bind="mail"></a></div></div>
+<div class="cl"><span class="ic">📞</span><div><small>Phone</small><a data-bind="tel"></a></div></div>
+<div class="cl"><span class="ic">💬</span><div><small>WhatsApp</small><a data-bind="wa" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div>
+<div class="cl"><span class="ic">📍</span><div><small>Location</small><span data-bind="location"></span></div></div>
+<div class="row" style="margin-top:14px"><a class="btn" data-bind="github" target="_blank" rel="noopener">GitHub</a><a class="btn" data-bind="linkedin" target="_blank" rel="noopener">LinkedIn</a><a class="btn" data-bind="wa" target="_blank" rel="noopener">WhatsApp</a></div>
+</div>
+<form class="glass" id="form" novalidate>
+<h3>Send Me a Message</h3>
+<input class="hp" name="botcheck" tabindex="-1" autocomplete="off">
+<label for="n">Full Name</label><input id="n" name="name" autocomplete="name"><div class="err"></div>
+<label for="e">Email Address</label><input id="e" name="email" type="email" autocomplete="email"><div class="err"></div>
+<label for="s">Subject</label><input id="s" name="subject"><div class="err"></div>
+<label for="m">Message</label><textarea id="m" name="message" rows="5"></textarea><div class="err"></div>
+<button class="btn pri" id="send" type="submit" style="margin-top:10px;width:100%;justify-content:center">Send Message</button>
+</form>
+</div></div></section>
+</main>
+<footer>© <span id="yr"></span> SHEHARYAR · Designed & built with care</footer>
+
+<div id="cvm"><div class="cvbar"><button class="btn pri" id="cvSave">Save / Download PDF</button><button class="btn" id="cvClose">Close</button></div>
+<div class="paper"><h1>Sheharyar</h1><div>Information Technology Student · <span data-bind="location"></span><br><span data-bind="emailText"></span> · <span data-bind="phoneText"></span></div>
+<h3>Career Objective</h3><div>IT student seeking internship and entry-level opportunities to grow technical skills and contribute to real-world projects.</div>
+<h3>Education</h3><div>BS Information Technology — University of Sindh, 6th Semester (Expected graduation: 2028)</div>
+<h3>Technical Skills</h3><div>HTML, CSS, JavaScript, Python, SQL / Databases, Git & GitHub, Problem Solving</div>
+<h3>Projects</h3><ul id="cvProj"></ul></div></div>
+<div id="toast" role="status"></div>
+
+<script>
+/* ===== EDIT YOUR DETAILS HERE (placeholders until you provide yours) ===== */
+const CONFIG={
+ email:"your.email@example.com",
+ phone:"+92 300 0000000",
+ whatsapp:"923000000000",           // digits only, with country code
+ github:"https://github.com/your-username",
+ linkedin:"https://www.linkedin.com/in/your-username",
+ location:"Pakistan",
+ cvPdfUrl:"",                        // optional: link to your real PDF (e.g. "cv/Sheharyar-CV.pdf")
+ web3formsKey:""                     // free key from web3forms.com → delivers messages to your inbox
+};
+const SKILLS=[["HTML5",90],["CSS3 & Responsive Design",85],["Python",75],["Database / SQL",70],["JavaScript",65],["Git & GitHub",65],["Networking Basics",55],["Problem Solving",80]];
+const PROJECTS=[
+ {t:"Personal Portfolio",d:"Responsive dark-theme portfolio with glassmorphism UI, animations and a working contact form.",s:["HTML","CSS","JavaScript"]},
+ {t:"Student Management System",d:"Database-driven app to add, search and update student records with a clean interface.",s:["Python","SQL","SQLite"]},
+ {t:"Task Tracker Web App",d:"Simple productivity app with task filters and local persistence, built mobile-first.",s:["HTML","CSS","JavaScript"]}
+];
+const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+const tel=CONFIG.phone.replace(/[^\d+]/g,"");
+const B={github:CONFIG.github,linkedin:CONFIG.linkedin,mail:"mailto:"+CONFIG.email,tel:"tel:"+tel,wa:"https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("Hello Sheharyar, I found your portfolio.")};
+$$("[data-bind]").forEach(el=>{const k=el.dataset.bind;
+ if(k==="location")el.textContent=CONFIG.location;
+ else if(k==="emailText")el.textContent=CONFIG.email;
+ else if(k==="phoneText")el.textContent=CONFIG.phone;
+ else{el.href=B[k];if(k==="mail")el.textContent=CONFIG.email;if(k==="tel")el.textContent=CONFIG.phone}});
+$("#yr").textContent=new Date().getFullYear();
+/* render */
+$("#skillGrid").innerHTML=SKILLS.map(([n,v])=>`<div class="glass skill reveal"><h3>${n}<span style="color:var(--c)">${v}%</span></h3><div class="bar"><i data-w="${v}"></i></div></div>`).join("");
+$("#projGrid").innerHTML=PROJECTS.map(p=>`<article class="glass proj reveal"><h3>${p.t}</h3><p>${p.d}</p><div class="chips">${p.s.map(x=>`<span class="chip">${x}</span>`).join("")}</div><div class="row"><a class="btn pri" href="${CONFIG.github}" target="_blank" rel="noopener">Live Demo</a><a class="btn" href="${CONFIG.github}" target="_blank" rel="noopener">GitHub</a></div></article>`).join("");
+$("#cvProj").innerHTML=PROJECTS.map(p=>`<li><b>${p.t}</b> — ${p.d}</li>`).join("");
+/* nav */
+const burger=$("#burger"),links=$("#links");
+burger.onclick=()=>{const o=links.classList.toggle("open");burger.setAttribute("aria-expanded",o);burger.textContent=o?"✕":"☰"};
+$$("a",links).forEach(a=>a.onclick=()=>{links.classList.remove("open");burger.textContent="☰"});
+/* reveal + skill bars + active link */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");const b=$("i",e.target);if(b)b.style.width=b.dataset.w+"%";io.unobserve(e.target)}}),{threshold:.15});
+$$(".reveal").forEach(el=>io.observe(el));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("a",links).forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"});
+$$("main section").forEach(s=>so.observe(s));
+/* typing */
+const words=["IT Student","Web Developer","Python Enthusiast","Lifelong Learner"];let wi=0,ci=0,del=false;const ty=$("#type");
+(function tick(){const w=words[wi];ty.textContent=w.slice(0,ci);
+ if(!del&&ci===w.length){del=true;return setTimeout(tick,1400)}
+ if(del&&ci===0){del=false;wi=(wi+1)%words.length}
+ ci+=del?-1:1;setTimeout(tick,del?40:90)})();
+/* toast */
+let tt;function toast(m,bad){const t=$("#toast");t.textContent=m;t.className="show"+(bad?" bad":"");clearTimeout(tt);tt=setTimeout(()=>t.className="",5000)}
+/* CV */
+const cvm=$("#cvm");
+function openCV(){cvm.classList.add("open");document.body.style.overflow="hidden"}
+function closeCV(){cvm.classList.remove("open");document.body.style.overflow=""}
+$$("[data-cv]").forEach(b=>b.onclick=()=>{
+ if(CONFIG.cvPdfUrl){window.open(CONFIG.cvPdfUrl,"_blank");return}
+ openCV();if(b.dataset.cv==="download")setTimeout(()=>window.print(),300)});
+$("#cvClose").onclick=closeCV;$("#cvSave").onclick=()=>window.print();
+addEventListener("keydown",e=>{if(e.key==="Escape")closeCV()});
+/* form */
+const form=$("#form"),rules={name:v=>v.trim().length>=2||"Please enter your full name.",email:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)||"Enter a valid email address.",subject:v=>v.trim().length>=3||"Please add a subject.",message:v=>v.trim().length>=10||"Message must be at least 10 characters."};
+function check(el){const r=rules[el.name](el.value),er=el.nextElementSibling;er.textContent=r===true?"":r;return r===true}
+$$("input:not(.hp),textarea",form).forEach(el=>el.addEventListener("blur",()=>check(el)));
+form.onsubmit=async e=>{e.preventDefault();
+ const f=$$("input:not(.hp),textarea",form);if(!f.map(check).every(Boolean)){toast("Please fix the highlighted fields.",true);return}
+ if(form.botcheck.value)return;
+ const d=Object.fromEntries(new FormData(form)),btn=$("#send");btn.disabled=true;btn.textContent="Sending…";
+ try{
+  if(!CONFIG.web3formsKey)throw 0;
+  const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:CONFIG.web3formsKey,name:d.name,email:d.email,subject:d.subject,message:d.message,from_name:"Portfolio – Sheharyar"})});
+  const j=await r.json();if(!j.success)throw 0;
+  toast("✓ Message sent successfully! I’ll reply soon.");form.reset();
+ }catch{
+  /* fallback: open the visitor's email app with the message pre-filled */
+  location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent(d.subject)}&body=${encodeURIComponent(d.message+"\n\n— "+d.name+" ("+d.email+")")}`;
+  toast("Opening your email app to send the message…");form.reset();
+ }
+ btn.disabled=false;btn.textContent="Send Message"};
+</script>
+</body>
+</html>
